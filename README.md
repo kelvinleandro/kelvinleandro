@@ -8,8 +8,8 @@
 - 🤖 Focused on **Artificial Intelligence**, **LLM Agents** (LangChain/LangGraph), and **Full-Stack Development**.
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kelvinleandro&theme=dracula&show_icons=true&hide_border=true&count_private=true"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kelvinleandro&theme=dracula&show_icons=true&hide_border=true&layout=compact"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=kelvinleandro&theme=dracula&show_icons=true&hide_border=true&count_private=true"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=kelvinleandro&langs_count=4&size_weight=0.4&count_weight=0.6&theme=dracula&show_icons=true&hide_border=true&layout=compact"/>
 </div><br/>
 
 ## 🛠️ Tech Stack
